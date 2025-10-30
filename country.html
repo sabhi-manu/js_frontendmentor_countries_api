@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="country.css" />
+    <title>Document</title>
+</head>
+
+ <body class="bodyMode light">
+    <header>
+        <div class="head">
+            <h1>Where is the world</h1>
+              <p class="mode">Light Mode</p>
+        </div>
+    </header>
+    <div class="navigate">
+        <button>Back</button>
+    </div>
+
+    <div class="content">
+        <!-- <div class="flage">
+            <img src="https://flagcdn.com/uz.svg" alt="" />
+        </div>
+
+        <div class="countryDetails">
+            <div class="countryDetails">
+                <div class="name">${details.name.official}</div>
+
+                <div class="countryInfo">
+                    <div class="left">
+                        <p>
+                            <span class="hd">Native Name : </span><span class="hdIn">${details.name.common} </span>
+                        </p>
+                        <p>
+                            <span class="hd"> Population </span><span class="hdIn"> ${details.population} </span>
+                        </p>
+                        <p>
+                            <span class="hd"> Region</span><span class="hdIn">${details.region}</span>
+                        </p>
+                        <p>
+                            <span class="hd"> subregion
+                            </span><span class="hdIn"> ${details.subregion
+                                }</span>
+                        </p>
+                        <p>
+                            <span class="hd">capital
+                            </span><span class="hdIn"> ${details.capital
+                                }</span>
+                        </p>
+                    </div>
+                    <div class="right">
+                        <p>
+                            <span class="hd"> To Level Domain </span><span class="hdIn"> ${details.tld?.[0] ||
+                                "N/A"}</span>
+                        </p>
+                        <p>
+                            <span class="hd"> Currencies</span><span class="hdIn"> ${Object.values(details.currencies ||
+                                {}).map(c => c.name).join(", ")}</span>
+                        </p>
+                        <p>
+                            <span class="hd">Languages </span><span class="hdIn"> ${Object.values(details.languages ||
+                                {}).join(" , ")}</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="border">
+                    <p>Border Countries : ${details.borders? details.borders.map((val)=> `<span>${val}</span>` ).join('
+                        '): "NA" }</p>
+                </div>
+            </div>
+        </div> -->
+    </div>
+    <script src="country.js"></script>
+</body>
+
+</html>

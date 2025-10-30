@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* this header Section */
+
+.head{
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 10px 30px;
+    font-size: 1rem;
+    max-width: 1200px;
+    margin: auto;
+    row-gap: 20px;
+   box-shadow: 1px 1px 2px 5px rgb(210, 212, 212);
+}
+
+
+/* this is search section  */
+
+.searchDiv{
+      /* border: 1px   solid black; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 10px 30px;
+    
+    max-width: 1200px;
+    margin:20px auto;
+    row-gap: 20px;
+    min-height: 50px;
+    margin-top: 50px;
+   box-shadow: 1px 1px 2px 5px rgb(210, 212, 212);
+}
+.searchDiv input{
+    font-size: 20px;
+padding: 5px 10px;
+  
+}
+#region{
+    padding: 5px 10px;
+    font-size: 20px;
+}
+
+/* card container  */
+.cardContainer a{
+    color: inherit;
+    text-decoration: none;
+}
+.cardContainer{
+    /* border: 2px solid black; */
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    row-gap: 25px;
+
+}
+
+.card{
+    /* border: 1px solid black; */
+    box-shadow: 1px 5px 5px 5px rgb(210, 212, 212);
+border-radius: 10px;
+overflow: hidden;
+padding-bottom: 20px;
+width: 350px;
+height: 400px;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   gap: 20px;
+   padding-bottom: 20px;
+}
+.details{
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width: auto;
+  
+
+}
+
+.details h1{
+    text-transform: uppercase;
+    margin-block: 10px;
+    text-decoration: underline;
+    
+}
+
+.details p{
+    /* margin-block: 5px; */
+    margin-top: 5px;
+}
+
+.details span.detailsName{
+    font-weight: 800;
+    font-size: larger;
+
+}
+
+.details p span:last-child{
+    font-weight: 400;
+}
+
+
+
+
+img{
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+
+body.dark{
+    background-color:black ;
+    color: white;
+}
+.mode{
+    
+    padding: 2px 5px;
+    background-color: white;
+    color: black;
+}
+
